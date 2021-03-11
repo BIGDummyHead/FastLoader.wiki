@@ -1,1 +1,1 @@
-Modding Namespace
+Modding
