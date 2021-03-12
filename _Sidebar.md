@@ -1,5 +1,7 @@
 # **Wiki Guide**
 [**Home Page**](https://github.com/BIGDummyHead/FastLoader/wiki)
+
+[**Quick Quide**](https://github.com/BIGDummyHead/FastLoader/wiki/Quick-Guide)
 _____________________________
 #### FastandLow.Bootstrap:
 * [**Mod Loader**](https://github.com/BIGDummyHead/FastLoader/wiki/ModLoader)
