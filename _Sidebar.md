@@ -27,3 +27,4 @@ _____________________________
 * [**Utility Handler**](https://github.com/BIGDummyHead/FastLoader/wiki/Utility-Handler)
 * [**Method**](https://github.com/BIGDummyHead/FastLoader/wiki/Variable)
 * [**Variable**](https://github.com/BIGDummyHead/FastLoader/wiki/Method)
+__________________________________________________________________________________________
