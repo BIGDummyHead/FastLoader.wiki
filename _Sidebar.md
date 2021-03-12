@@ -14,5 +14,6 @@ _____________________________
 * [**Mod Event Handlers**](https://github.com/BIGDummyHead/FastLoader/wiki/ModEventHandlers)
 
 #### FastandLow.Modding.Serialization:
+* [**Settings**](https://github.com/BIGDummyHead/FastLoader/wiki/Settings)
 
 #### FastandLow.Modding.Utilities:
