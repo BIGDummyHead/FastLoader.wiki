@@ -17,3 +17,6 @@ _____________________________
 * [**Settings**](https://github.com/BIGDummyHead/FastLoader/wiki/Settings)
 
 #### FastandLow.Modding.Utilities:
+
+#### FastandLow.Modding.Utilities.Reflection
+
