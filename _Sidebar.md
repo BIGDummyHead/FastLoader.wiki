@@ -1,9 +1,8 @@
-**Wiki Guide**
+# **Wiki Guide**
 
 FastandLow.Bootstrap:
 
 FastandLow.Modding:
-
 * [Mod](https://github.com/BIGDummyHead/FastLoader/wiki/Mod)
 * [Mod Info](https://github.com/BIGDummyHead/FastLoader/wiki/Mod-Info)
 
