@@ -22,4 +22,6 @@ _____________________________
 * [**VRInput**](https://github.com/BIGDummyHead/FastLoader/wiki/VR-Input)
 
 #### FastandLow.Modding.Utilities.Reflection
-
+* [**Utility Handler**](https://github.com/BIGDummyHead/FastLoader/wiki/Utility-Handler)
+* [**Method**](https://github.com/BIGDummyHead/FastLoader/wiki/Variable)
+* [**Variable**](https://github.com/BIGDummyHead/FastLoader/wiki/Method)
