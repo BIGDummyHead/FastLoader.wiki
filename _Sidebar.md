@@ -17,6 +17,9 @@ _____________________________
 * [**Settings**](https://github.com/BIGDummyHead/FastLoader/wiki/Settings)
 
 #### FastandLow.Modding.Utilities:
+* [**Logging**](https://github.com/BIGDummyHead/FastLoader/wiki/Logging)
+* [**Mod Utilities**](https://github.com/BIGDummyHead/FastLoader/wiki/Mod-Utilities)
+* [**VRInput**](https://github.com/BIGDummyHead/FastLoader/wiki/VR-Input)
 
 #### FastandLow.Modding.Utilities.Reflection
 
