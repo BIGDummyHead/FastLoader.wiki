@@ -4,8 +4,8 @@ _____________________________
 ### FastandLow.Bootstrap:
 
 ### FastandLow.Modding:
-* [Mod](https://github.com/BIGDummyHead/FastLoader/wiki/Mod)
-* [Mod Info](https://github.com/BIGDummyHead/FastLoader/wiki/Mod-Info)
+* [**Mod**](https://github.com/BIGDummyHead/FastLoader/wiki/Mod)
+* [**Mod Info**](https://github.com/BIGDummyHead/FastLoader/wiki/Mod-Info)
 
 ### FastandLow.Modding.Events:
 
