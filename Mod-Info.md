@@ -1,4 +1,3 @@
-# ModInfo
 ## (Struct - Public)
 
 This structure serves as data for when a Mod is loaded, this structure is used to invoke Load(ModInfo) method
